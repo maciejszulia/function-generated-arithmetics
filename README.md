@@ -1,5 +1,7 @@
 # Function-generated arithmetics
 
+> This repository is archived. The code and its full history now live in [arytmetyki-generowane-funkcyjnie/catalogue](https://github.com/maciejszulia/arytmetyki-generowane-funkcyjnie/tree/main/catalogue).
+
 Reference implementation, numerical verification and a short paper (Polish and
 English) for operations of the form
 
